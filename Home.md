@@ -1,1 +1,1 @@
-Welcome to the XNeuron wiki! [Bericht ist hier](http://fasdf)
+Welcome to the XNeuron wiki! [Bericht ist hier](https://github.com/markxma1/XNeuron/blob/master/XNeuron.pdf)
